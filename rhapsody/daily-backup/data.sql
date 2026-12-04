@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict trIWlc3dZUrAzKCR9DjbADpWfQkfqxn6PLl8oGGqrPDuIOP1yETrDbotDobxPIx
+-- \restrict umk2XaNeR0godGze5cPjJ3NFWctlTbsa4ChmP708daU7ia8JZGSnbNhzu2utgDL
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -1478,6 +1478,6 @@ SELECT pg_catalog.setval('"public"."vip_ticket_sequence"', 44, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict trIWlc3dZUrAzKCR9DjbADpWfQkfqxn6PLl8oGGqrPDuIOP1yETrDbotDobxPIx
+-- \unrestrict umk2XaNeR0godGze5cPjJ3NFWctlTbsa4ChmP708daU7ia8JZGSnbNhzu2utgDL
 
 RESET ALL;
